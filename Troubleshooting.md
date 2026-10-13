@@ -4,7 +4,7 @@
 
 Change **Companion address** under `/subby` → **Advanced → Connection settings** before `/subby connect`. A remote Minecraft server cannot use your computer's localhost service. Check the public `/health` page and that the reverse proxy forwards WebSocket upgrades.
 
-The maintainer's `https://subby.falix.org` is a test/development server with no assurances of reliability. Self-hosting is expected.
+I host `https://subby.falix.org` for development and testing only, with no assurances of reliability. Self-hosting is expected.
 
 ## Continue with Twitch does nothing
 

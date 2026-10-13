@@ -34,7 +34,7 @@ The optional Dockerfile and Compose recipe start `src/main.js` directly with env
 
 Check `https://YOUR-HOST/health` returns `{"status":"ok","protocol":1}`. In Minecraft, open `/subby` → **Advanced → Connection settings → Companion address** and **change the host before pairing**. Then run `/subby connect`, sign in with Twitch and confirm the channel.
 
-> The maintainer's [https://subby.falix.org](https://subby.falix.org) is a **test/development server** with **no assurances of reliability**. **Self-hosting is expected.** It is not a production service and is not the base URL for your own deployment.
+> I provide [https://subby.falix.org](https://subby.falix.org) for **development and testing only**, with **no assurances of reliability**. **Self-hosting is expected.** It is not a production service and is not the base URL for your own deployment.
 
 The default `localhost` URL works only if Minecraft can reach Companion on the same computer. Use your public HTTPS service URL for a remote server.
 
